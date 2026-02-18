@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emmaca Fashion</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">Emmaca Fashion</a>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="site-nav" id="siteNav">
+          <a href="#collections">Collections</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <h1>Modern style, timeless craft</h1>
+          <p>Hand-picked garments and accessories designed to elevate your wardrobe.</p>
+          <a class="btn" href="#collections">Explore Collections</a>
+        </div>
+      </section>
+
+      <section id="collections" class="container collections">
+        <h2>Featured Collections</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Elegant dress" />
+            <h3>Evening Elegance</h3>
+            <p>Luxurious fabrics and refined silhouettes.</p>
+          </article>
+            <article class="card">
+              <a href="products/product-evening-elegance.html">
+                <img src="https://images.unsplash.com/photo-1503342452485-86f7a5a6b7f8?q=80&w=1400&auto=format&fit=crop" alt="Elegant dress" />
+                <h3>Evening Elegance</h3>
+                <p>Luxurious fabrics and refined silhouettes.</p>
+              </a>
+            </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1520975912290-2b4a6a8b9b6b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" alt="Stylish outfit" />
+            <h3>Everyday Chic</h3>
+            <p>Comfortable staples with modern details.</p>
+          </article>
+            <article class="card">
+              <a href="products/product-everyday-chic.html">
+                <img src="https://images.unsplash.com/photo-1520975912290-2b4a6a8b9b6b?q=80&w=1400&auto=format&fit=crop" alt="Stylish outfit" />
+                <h3>Everyday Chic</h3>
+                <p>Comfortable staples with modern details.</p>
+              </a>
+            </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" alt="Accessories" />
+            <h3>Accessories</h3>
+            <p>Finishing touches that complete your look.</p>
+          </article>
+            <article class="card">
+              <a href="products/product-accessories.html">
+                <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=1400&auto=format&fit=crop" alt="Accessories" />
+                <h3>Accessories</h3>
+                <p>Finishing touches that complete your look.</p>
+              </a>
+            </article>
+            <article class="card">
+              <a href="products/product-classic-tailoring.html">
+                <img src="https://images.unsplash.com/photo-1520975912290-2b4a6a8b9b6b?q=80&w=1400&auto=format&fit=crop" alt="Tailored jacket" />
+                <h3>Classic Tailoring</h3>
+                <p>Timeless jackets and tailoring.</p>
+              </a>
+            </article>
+            <article class="card">
+              <a href="products/product-summer-floral-dress.html">
+                <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?q=80&w=1400&auto=format&fit=crop" alt="Floral dress" />
+                <h3>Summer Floral Dress</h3>
+                <p>Lightweight floral pieces for warm days.</p>
+              </a>
+            </article>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>About Emmaca</h2>
+        <p>Emmaca Fashion creates thoughtfully designed clothing and accessories with a focus on quality, fit, and sustainability. We combine modern aesthetics with classic craftsmanship to build a wardrobe that lasts.</p>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Contact</h2>
+        <p>Have a question or want to collaborate? Send us a message.</p>
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button class="btn" type="submit">Send</button>
+        </form>
+        <div id="contactResult" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Emmaca Fashion — All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

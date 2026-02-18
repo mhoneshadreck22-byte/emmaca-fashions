@@ -1,0 +1,12 @@
+{
+  "name": "emmaca-fashions-site",
+  "version": "1.0.0",
+  "description": "Static site with a small product API for Emmaca Fashion",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}

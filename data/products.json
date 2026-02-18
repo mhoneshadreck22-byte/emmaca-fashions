@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "evening-elegance",
+    "sku": "EE-GOWN-01",
+    "title": "Evening Elegance Gown",
+    "price": 249,
+    "image": "https://images.unsplash.com/photo-1503342452485-86f7a5a6b7f8?q=80&w=1600&auto=format&fit=crop",
+    "lead": "A refined evening gown crafted from premium silk blend with elegant draping.",
+    "sizes": ["XS","S","M","L"],
+    "material": "Silk blend",
+    "care": "Dry clean only",
+    "details": ["Premium silk blend","Tailored fit","Available in custom colors"]
+  },
+  {
+    "slug": "everyday-chic",
+    "sku": "EC-SET-01",
+    "title": "Everyday Chic Set",
+    "price": 129,
+    "image": "https://images.unsplash.com/photo-1520975912290-2b4a6a8b9b6b?q=80&w=1600&auto=format&fit=crop",
+    "lead": "Effortless wardrobe staples made with breathable fabrics for all-day comfort.",
+    "sizes": ["XS","S","M","L","XL"],
+    "material": "Cotton blend",
+    "care": "Machine wash cold",
+    "details": ["Breathable cotton blend","Durable stitching","Relaxed silhouette"]
+  },
+  {
+    "slug": "accessories",
+    "sku": "ACC-01",
+    "title": "Signature Accessories",
+    "price": 39,
+    "image": "https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=1600&auto=format&fit=crop",
+    "lead": "Handpicked accessories to finish every outfit — bags, belts, and jewelry.",
+    "sizes": [],
+    "material": "Varies",
+    "care": "Follow product-specific instructions",
+    "details": ["Handpicked styles","Leather and metal options","Limited runs"]
+  },
+  {
+    "slug": "classic-tailoring",
+    "sku": "CT-JKT-01",
+    "title": "Classic Tailoring Jacket",
+    "price": 199,
+    "image": "https://images.unsplash.com/photo-1520975912290-2b4a6a8b9b6b?q=80&w=1600&auto=format&fit=crop",
+    "lead": "A timeless tailored jacket with structured shoulders and refined finishing.",
+    "sizes": ["S","M","L"],
+    "material": "Wool blend",
+    "care": "Dry clean only",
+    "details": ["Wool blend","Fully lined","Made in small batches"]
+  },
+  {
+    "slug": "summer-floral-dress",
+    "sku": "SF-DRS-01",
+    "title": "Summer Floral Dress",
+    "price": 89,
+    "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?q=80&w=1600&auto=format&fit=crop",
+    "lead": "Lightweight floral dress perfect for warm days and evening strolls.",
+    "sizes": ["XS","S","M","L"],
+    "material": "Viscose",
+    "care": "Machine wash gentle",
+    "details": ["Lightweight viscose","Floral print","Breathable lining"]
+  }
+]
